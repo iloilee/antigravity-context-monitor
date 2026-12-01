@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <!-- Outer subtle track ring with ~10% margin -->
+  <circle cx="64" cy="64" r="48" stroke="#64748B" stroke-opacity="0.28" stroke-width="12" stroke-linecap="round" />
+  <!-- Active gauge arc (cyan -> indigo -> amber) -->
+  <path d="M 24.4 92.8 A 48 48 0 1 1 103.6 92.8" stroke="url(#gaugeGrad)" stroke-width="12" stroke-linecap="round" />
+  <!-- Center needle & hub -->
+  <path d="M 64 64 L 91 37" stroke="#F59E0B" stroke-width="6.5" stroke-linecap="round" />
+  <circle cx="64" cy="64" r="9" fill="#4F46E5" stroke="#E0E7FF" stroke-width="3" />
+  <!-- Bottom indicator bars representing context budget -->
+  <rect x="40" y="96" width="12" height="6" rx="3" fill="#14B8A6" />
+  <rect x="58" y="96" width="12" height="6" rx="3" fill="#6366F1" />
+  <rect x="76" y="96" width="12" height="6" rx="3" fill="#F59E0B" />
+  <defs>
+    <linearGradient id="gaugeGrad" x1="16" y1="96" x2="112" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14B8A6" />
+      <stop offset="55%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+</svg>

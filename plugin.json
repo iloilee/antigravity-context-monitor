@@ -1,0 +1,14 @@
+{
+  "name": "context-monitor",
+  "displayName": "Context Monitor",
+  "version": "1.0.0",
+  "description": "Theo dõi context window theo thời gian thực từ transcript, cảnh báo sớm khi vượt ngưỡng chất lượng và hỗ trợ 4 chiến lược xử lý (/compact, Handoff, Subagent, cắt bloat).",
+  "logo": "assets/logo.svg",
+  "homepage": "https://github.com/iloilee/antigravity-context-monitor",
+  "repository": "https://github.com/iloilee/antigravity-context-monitor",
+  "suggestedPrompts": [
+    "Mở Context Monitor để xem mức sử dụng context hiện tại",
+    "Kiểm tra bước nào đang tốn nhiều context nhất và gợi ý cách giảm",
+    "Tạo bản tóm tắt Handoff gọn nhẹ để chuyển sang cuộc hội thoại mới"
+  ]
+}

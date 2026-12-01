@@ -1,0 +1,11 @@
+{
+  "context-threshold-alert": {
+    "PostInvocation": [
+      {
+        "type": "command",
+        "command": "node src/hook-post-invocation.mjs",
+        "timeout": 5
+      }
+    ]
+  }
+}
